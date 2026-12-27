@@ -4,12 +4,12 @@ Projet de première année de BTS SIO (séquence « HTML5 - CSS3 - Bootstrap »)
 
 ## Ce que contient ce dépôt
 
-- `mentions.html` : la page de mentions légales du site. Le nom de famille de mon binôme est abrégé.
+- `mentions.html` : la page de mentions légales du site.
 - `css/style.css` : la feuille de style personnalisée (variables CSS, barre de navigation, bandeau d'accueil, cartes, pied de page).
 
 ## Ce qui manque
 
-- **La page d'accueil (`index`) n'est plus disponible.** Le fichier a été écrasé en janvier 2026 par un autre fichier. Je n'ai pas pu le récupérer, donc je ne le republie pas de mémoire.
+- **La page d'accueil (`index`) n'est plus disponible.** Le fichier a été écrasé en janvier 2026 par un autre fichier. Je n'ai pas pu le récupérer.
 - Les images et les fichiers de Bootstrap ne sont pas inclus : ce sont des fichiers de tiers.
 - Le sujet et le guide de l'enseignant ne sont pas inclus.
 
