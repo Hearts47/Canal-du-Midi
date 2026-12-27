@@ -6,12 +6,12 @@ Projet de première année de BTS SIO (séquence « HTML5 - CSS3 - Bootstrap »)
 
 - `mentions.html` : la page de mentions légales du site.
 - `css/style.css` : la feuille de style personnalisée (variables CSS, barre de navigation, bandeau d'accueil, cartes, pied de page).
+- `Docs/` : les documents fournis par l'enseignant, pour comprendre le projet : le sujet (`Projet_TP_Canal_du_Midi.pdf`), le guide (`Guide_TP_Canal_du_Midi.md.pdf`), la gestion de projet agile avec le tableau Kanban (`Gestion_Projet_agile_TP_Canal_du_Midi.md.pdf`) et la maquette du graphiste (`maquette_accueil.png`). Ce ne sont pas mes productions.
 
 ## Ce qui manque
 
 - **La page d'accueil (`index`) n'est plus disponible.** Le fichier a été écrasé en janvier 2026 par un autre fichier. Je n'ai pas pu le récupérer.
 - Les images et les fichiers de Bootstrap ne sont pas inclus : ce sont des fichiers de tiers.
-- Le sujet et le guide de l'enseignant ne sont pas inclus.
 
 ## Lancer la page
 
